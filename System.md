@@ -93,7 +93,7 @@ Start the engine. This will start all three portions of the system, `Rendering`,
 1. Render
 2. Update frame buffer
 3. Update Scripts
-4. Update Pysics
+4. Update Physics
 5. Poll events with [GLFW](http://www.glfw.org/)
 
 Note that some of this is not currently implemented, specifically the `Physics` portion, but it gives a general idea as to what will happen here. All tasks after updating the frame will be simulated "simultaneously".
