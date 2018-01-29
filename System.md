@@ -1,3 +1,6 @@
+### [Header](https://github.com/johnathontheriot/Edge/blob/master/OGL%20-%20EGE/engine/system/System.hpp)
+### [Implementation](https://github.com/johnathontheriot/Edge/blob/master/OGL%20-%20EGE/engine/system/System.cpp)
+
 # Purpose
 
 The core of the engine. This class will control windows, managers, and engine processes. The user will be given full control of these processes in the final release, but for now, we'll bootstrap some of it to keep things working as expected. The main use for this class will be:
