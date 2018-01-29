@@ -1,0 +1,1 @@
+[Back to Home](https://github.com/johnathontheriot/Edge/wiki)
