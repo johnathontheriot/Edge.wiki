@@ -1,3 +1,6 @@
+[Header](https://github.com/johnathontheriot/Edge/blob/master/OGL%20-%20EGE/engine/system/WindowConfig.hpp)
+[Implementation](https://github.com/johnathontheriot/Edge/blob/master/OGL%20-%20EGE/engine/system/WindowConfig.cpp)
+
 The engine is configurable through `JSON`.
 
 ```json
