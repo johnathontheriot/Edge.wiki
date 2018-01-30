@@ -1,5 +1,6 @@
-### [Header](https://github.com/johnathontheriot/Edge/blob/master/OGL%20-%20EGE/engine/system/System.hpp)
-### [Implementation](https://github.com/johnathontheriot/Edge/blob/master/OGL%20-%20EGE/engine/system/System.cpp)
+[Header](https://github.com/johnathontheriot/Edge/blob/master/OGL%20-%20EGE/engine/system/System.hpp) 
+
+[Implementation](https://github.com/johnathontheriot/Edge/blob/master/OGL%20-%20EGE/engine/system/System.cpp)
 
 # Purpose
 
